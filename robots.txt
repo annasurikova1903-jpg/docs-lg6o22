@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://reference-06gd70.joychicbar.co.nz/sitemap.xml
